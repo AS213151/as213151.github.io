@@ -13,7 +13,6 @@ permalink: /network/
   - [core-de-fra2](https://atlas.ripe.net/probes/1000612/)
 
 ## Tools
-- [Status Page](https://status.as213151.net/)
 - [Looking Glass](https://lg.as213151.net)
 
 ## More Information
